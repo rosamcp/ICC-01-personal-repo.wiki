@@ -1,1 +1,1 @@
-## Frederico Rosa cybersecurity Wiki
+Frederico Rosa cybersecurity Wiki
