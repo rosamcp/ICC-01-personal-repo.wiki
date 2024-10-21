@@ -1,2 +1,2 @@
 Hello, my name is Frederico Rosa!
-Welcome to my personal cybersecurity wiki!
+Welcome to my personal cybersecurity course wiki!
