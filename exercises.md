@@ -1,1 +1,0 @@
-All the scripts, bash, powershell, python go here.
